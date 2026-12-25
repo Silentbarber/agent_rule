@@ -1,0 +1,12 @@
+# Local and sensitive files
+*.jsonl
+*.jsonl.zst
+*.sqlite
+*.db
+.env
+.env.*
+auth*
+config*.toml
+secrets/
+private/
+raw_conversations/
